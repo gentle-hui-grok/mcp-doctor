@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-doctor"
+version = "0.1.0"
+description = "Why won't my MCP server start? Diagnose config, startup and handshake failures with the actual fix"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+mcp-doctor = "mcp_doctor.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_doctor"]
